@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="gray_light">#F5F7FA</color>
+    <color name="gray_medium">#9E9E9E</color>
+
+    <color name="blue_primary">#0D47A1</color>
+    <color name="blue_secondary">#1976D2</color>
+    <color name="blue_accent">#64B5F6</color>
+
+    <color name="green_success">#43A047</color>
+    <color name="red_error">#E53935</color>
+    <color name="yellow_warning">#FBC02D</color>
+</resources>
